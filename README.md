@@ -1,34 +1,51 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px"> Hey, I'm Hari Appisetty!
-</h1>
+<div align="center">
 
-<p align="center">
-  <em>B.Tech CS (AI Specialization) • Data Science • Machine Learning • Full-Stack Development</em>
-</p>
+<!-- Animated Typing Header -->
+<a href="https://appisettyhari.github.io">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Hey+%F0%9F%91%8B+I'm+Hari+Appisetty!;Data+Scientist+%7C+ML+Engineer+%7C+Builder" alt="Typing SVG" />
+</a>
 
-<p align="center">
-  <a href="https://linkedin.com/in/appisettyhari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ajay6301311964hari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/APPISETTYHARI"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<br/>
+
+<!-- Subtitle -->
+<samp>B.Tech CS (AI Specialization) • Data Science • Machine Learning • Full-Stack Development</samp>
+
+<br/><br/>
+
+<!-- Social Badges -->
+<a href="https://appisettyhari.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-appisettyhari.github.io-6C63FF?style=for-the-badge&logoColor=white" /></a>
+<a href="https://linkedin.com/in/appisettyhari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ajay6301311964hari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/APPISETTYHARI"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=APPISETTYHARI&color=6C63FF&style=flat-square&label=Profile+Views" />
+
+</div>
 
 ---
 
 ## 🧑‍💻 About Me
 
-🎓 **B.Tech Computer Science (AI Specialization)** from Bharath University, Chennai — **CGPA 8.8** (First Class with Distinction)
+```yaml
+name: Hari Appisetty
+located_in: Chennai, India 🇮🇳
+education: B.Tech CS (AI Specialization) — CGPA 8.8 (First Class with Distinction)
+certification: Data Science (Distinction) — ExcelR Solutions
+internships: 4 (AIVariant • Shiash Info Solutions • InternPE • VaultOfCodes)
 
-📊 **Data Science Certified** (Distinction) from ExcelR Solutions
-
-💼 **4 Industry Internships** in Python Development, Machine Learning & Data Science
-
-📍 Based in **Chennai, India** 🇮🇳
+currently_building: AI-powered applications that solve real problems
+interests: [Machine Learning, Data Science, Computer Vision, Full-Stack Dev, Android]
+```
 
 I build things that solve real problems — from ML models that predict customer behaviour to blockchain security frameworks that protect healthcare data. I love turning complex datasets into actionable insights and shipping production-ready applications.
 
 ---
 
 ## 🛠️ Tech Stack
+
+<div align="center">
 
 **Languages**
 
@@ -55,9 +72,12 @@ I build things that solve real problems — from ML models that predict customer
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+</div>
 
 ---
 
@@ -67,6 +87,7 @@ I build things that solve real problems — from ML models that predict customer
 |---------|-------------|------|
 | [⚡ ABRJobsApplier](https://github.com/APPISETTYHARI/ABRJobsApplier) | Full-stack job search dashboard with AI matching & cover letters | Node.js, Gemini AI, Express |
 | [📸 PoseSnapAR](https://github.com/APPISETTYHARI/PoseSnapAR) | AI-powered AR pose-matching camera with real-time skeleton tracking | TensorFlow.js, MoveNet, Capacitor |
+| [🌍 GEO-CALL](https://github.com/APPISETTYHARI/GEO-CALL) | Location-based emergency calling app with geofencing | Android, Kotlin, Google Maps |
 | [🎮 Roofline Dash](https://github.com/APPISETTYHARI/Roofline-Dash-3D-Runner) | 3D endless runner game with 69 GLTF assets & glassmorphism UI | Three.js, JavaScript, WebGL |
 | [🔥 ThermalGuardian](https://github.com/APPISETTYHARI/ThermalGuardian) | Android app that monitors battery temp & triggers emergency protocols | Kotlin, Android SDK |
 | [🔗 Blockchain Health Security](https://github.com/APPISETTYHARI/Blockchain-Based-Logging-to-Defeat-Malicious-Insiders) | Blockchain audit ledger for remote health monitoring systems | Java, JSP, MySQL, Smart Contracts |
@@ -77,14 +98,19 @@ I build things that solve real problems — from ML models that predict customer
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=APPISETTYHARI&show_icons=true&theme=radical&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=APPISETTYHARI&layout=compact&theme=radical&hide_border=true" height="170" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=APPISETTYHARI&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=APPISETTYHARI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=APPISETTYHARI&theme=radical&hide_border=true" />
-</p>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=APPISETTYHARI&theme=tokyonight&hide_border=true&background=0D1117" />
+</div>
+
+<!-- Activity Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=APPISETTYHARI&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FFFFFF" width="98%" />
+</div>
 
 ---
 
@@ -105,10 +131,27 @@ I build things that solve real problems — from ML models that predict customer
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=APPISETTYHARI&color=blueviolet&style=flat-square&label=Profile+Views" />
-</p>
+<!-- Snake Animation -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/APPISETTYHARI/APPISETTYHARI/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/APPISETTYHARI/APPISETTYHARI/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/APPISETTYHARI/APPISETTYHARI/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
-<p align="center">
-  <em>⭐ From <a href="https://github.com/APPISETTYHARI">APPISETTYHARI</a> — always building, always learning.</em>
-</p>
+---
+
+<div align="center">
+
+### 💡 *"The best way to predict the future is to build it."*
+
+<br/>
+
+🌐 **[Visit My Portfolio →](https://appisettyhari.github.io)** 🌐
+
+<br/>
+
+<samp>⭐ From <a href="https://github.com/APPISETTYHARI">APPISETTYHARI</a> — always building, always learning.</samp>
+
+</div>
